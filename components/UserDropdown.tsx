@@ -17,9 +17,7 @@ import {
 import { LogOut, User } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { Avatar, AvatarFallback, AvatarImage } from "./ui/avatar";
-import Nav_Items from "@/lib/constant";
 import NavItems from "./NavItems";
-
 export function UserDropdown() {
     const router = useRouter();
     const handleSignOut = () => {
